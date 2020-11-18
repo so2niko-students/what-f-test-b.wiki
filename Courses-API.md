@@ -1,4 +1,5 @@
 **Get list of courses** `/api/courses`
+
 _Response body:_ 
 ```
 [
@@ -11,6 +12,7 @@ _Response body:_
 ```
 ----------------------------------
 **Post a course** `/api/courses`
+
 _Request body:_ 
 ```
 {
@@ -25,6 +27,7 @@ _Response body:_
 ```
 ------------------------------------
 **Put a course** `api/courses/[id]`
+
 _Request body:_
 ```
 {
