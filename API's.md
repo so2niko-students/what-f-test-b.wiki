@@ -1,0 +1,1 @@
+[API's](https://github.com/so2niko-students/what-f-test-b/wiki/API_s)
