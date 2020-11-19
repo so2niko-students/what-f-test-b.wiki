@@ -1,3 +1,4 @@
+##  API
 
 - [Authorization + Registration ](https://github.com/so2niko-students/what-f-test-b/wiki/Authrorization---Registration)
 - [Courses](https://github.com/so2niko-students/what-f-test-b/wiki/Courses-API)
