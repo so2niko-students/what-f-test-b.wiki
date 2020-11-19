@@ -5,4 +5,5 @@
 - [Groups](https://github.com/so2niko-students/what-f-test-b/wiki/Group-API)
 - [Mentors](https://github.com/so2niko-students/what-f-test-b/wiki/Mentors-API)
 - [Students](https://github.com/so2niko-students/what-f-test-b/wiki/Students-API)
+- [Lessons](https://github.com/so2niko-students/what-f-test-b/wiki/Lessons-API)
 
