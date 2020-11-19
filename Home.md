@@ -1,1 +1,1 @@
-- Courses
+- [Courses](https://github.com/so2niko-students/what-f-test-b/wiki/Courses-API)
